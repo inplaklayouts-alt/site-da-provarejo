@@ -36,7 +36,7 @@ function hero() {
   return `
 <section class="hero" aria-labelledby="hero-titulo" data-hero>
   <div class="hero__media">
-    ${picture('hero-obra', { alt: 'Obra de loja entregue pela Provarejo', sizes: '100vw', priority: true, width: 1600 })}
+    ${picture('hero-obra', { alt: 'Galpão comercial com fachada em placas cinza e faixas amarelas, visto de cima', sizes: '100vw', priority: true, width: 1600, style: 'object-position:55% 38%' })}
     <div class="hero__blueprint" aria-hidden="true"><span class="hero__laser"></span></div>
   </div>
   <div class="hero__shade" aria-hidden="true"></div>

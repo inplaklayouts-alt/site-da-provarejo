@@ -993,8 +993,8 @@ a:hover .link-arrow .icon,
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(18, 19, 21, 0.94) 0%, rgba(18, 19, 21, 0.78) 42%, rgba(18, 19, 21, 0.25) 100%),
-    linear-gradient(0deg, rgba(18, 19, 21, 0.7) 0%, transparent 40%);
+    linear-gradient(90deg, rgba(18, 19, 21, 0.92) 0%, rgba(18, 19, 21, 0.72) 38%, rgba(18, 19, 21, 0.12) 100%),
+    linear-gradient(0deg, rgba(18, 19, 21, 0.6) 0%, transparent 35%);
 }
 
 .hero__inner {

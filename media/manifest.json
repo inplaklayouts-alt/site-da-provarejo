@@ -1,1 +1,8 @@
-{}
+{
+ "hero-obra": {
+  "dir": "fotos",
+  "w": 1599,
+  "h": 1066,
+  "single": "hero-obra.webp"
+ }
+}

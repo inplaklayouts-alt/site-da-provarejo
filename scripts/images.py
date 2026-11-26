@@ -29,6 +29,7 @@ FORCE = '--force' in sys.argv
 # Fotos reais: chave (a mesma de src/content/photos.mjs) -> arquivo em _originais/fotos/
 # Exemplo:  'hero-obra': 'hero-obra.jpg',
 PHOTOS = {
+    'hero-obra': 'hero-obra.webp',
 }
 
 PHOTO_WIDTHS = [480, 800, 1200, 1600]
