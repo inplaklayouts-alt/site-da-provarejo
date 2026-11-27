@@ -4,5 +4,239 @@
   "w": 1599,
   "h": 1066,
   "single": "hero-obra.webp"
+ },
+ "hero-canteiro": {
+  "dir": "fotos",
+  "w": 1600,
+  "h": 1200,
+  "single": "hero-canteiro.jpg"
+ },
+ "servico-construcao": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 720,
+  "single": "servico-construcao.jpg"
+ },
+ "servico-reforma": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "servico-reforma.jpg"
+ },
+ "servico-estrutura": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "servico-estrutura.jpg"
+ },
+ "servico-instalacoes": {
+  "dir": "fotos",
+  "w": 960,
+  "h": 1280,
+  "single": "servico-instalacoes.jpg"
+ },
+ "segmento-supermercado": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "segmento-supermercado.jpg"
+ },
+ "sobre-equipe": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "sobre-equipe.jpg"
+ },
+ "sobre-escritorio": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "sobre-escritorio.jpg"
+ },
+ "blog-loja-aberta": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "blog-loja-aberta.jpg"
+ },
+ "blog-documentacao": {
+  "dir": "fotos",
+  "w": 960,
+  "h": 1280,
+  "single": "blog-documentacao.jpg"
+ },
+ "blog-estrutura": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "blog-estrutura.jpg"
+ },
+ "case-canossa-antes": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "case-canossa-antes.jpg"
+ },
+ "case-canossa-depois": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "case-canossa-depois.jpg"
+ },
+ "case-varejao-antes": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "case-varejao-antes.jpg"
+ },
+ "case-varejao-depois": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 720,
+  "single": "case-varejao-depois.jpg"
+ },
+ "case-alvorada-antes": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "case-alvorada-antes.jpg"
+ },
+ "case-alvorada-depois": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "case-alvorada-depois.jpg"
+ },
+ "obra-canossa-fachada": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-canossa-fachada.jpg"
+ },
+ "obra-canossa-adega": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-canossa-adega.jpg"
+ },
+ "obra-canossa-estrutura": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 720,
+  "single": "obra-canossa-estrutura.jpg"
+ },
+ "obra-canossa-fundacao": {
+  "dir": "fotos",
+  "w": 960,
+  "h": 1280,
+  "single": "obra-canossa-fundacao.jpg"
+ },
+ "obra-canossa-transformador": {
+  "dir": "fotos",
+  "w": 960,
+  "h": 1280,
+  "single": "obra-canossa-transformador.jpg"
+ },
+ "obra-varejao-montagem": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 1280,
+  "single": "obra-varejao-montagem.jpg"
+ },
+ "obra-varejao-laje": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-varejao-laje.jpg"
+ },
+ "obra-varejao-salao": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-varejao-salao.jpg"
+ },
+ "obra-varejao-eletrocalhas": {
+  "dir": "fotos",
+  "w": 960,
+  "h": 1280,
+  "single": "obra-varejao-eletrocalhas.jpg"
+ },
+ "obra-varejao-estacionamento": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-varejao-estacionamento.jpg"
+ },
+ "obra-uniao-aerea": {
+  "dir": "fotos",
+  "w": 1600,
+  "h": 900,
+  "single": "obra-uniao-aerea.jpg"
+ },
+ "obra-uniao-guindaste": {
+  "dir": "fotos",
+  "w": 1600,
+  "h": 900,
+  "single": "obra-uniao-guindaste.jpg"
+ },
+ "obra-uniao-terraplenagem": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 958,
+  "single": "obra-uniao-terraplenagem.jpg"
+ },
+ "obra-uniao-estrutura": {
+  "dir": "fotos",
+  "w": 1600,
+  "h": 1200,
+  "single": "obra-uniao-estrutura.jpg"
+ },
+ "obra-alvorada-trelicas": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-alvorada-trelicas.jpg"
+ },
+ "obra-alvorada-steeldeck": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-alvorada-steeldeck.jpg"
+ },
+ "obra-alvorada-pilares": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-alvorada-pilares.jpg"
+ },
+ "obra-alvorada-fundacao": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-alvorada-fundacao.jpg"
+ },
+ "obra-alvorada-fachada": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 960,
+  "single": "obra-alvorada-fachada.jpg"
+ },
+ "obra-atacadao-aerea": {
+  "dir": "fotos",
+  "w": 1280,
+  "h": 720,
+  "single": "obra-atacadao-aerea.jpg"
+ },
+ "obra-atacadao-drenagem": {
+  "dir": "fotos",
+  "w": 768,
+  "h": 1024,
+  "single": "obra-atacadao-drenagem.jpg"
+ },
+ "obra-atacadao-totem": {
+  "dir": "fotos",
+  "w": 774,
+  "h": 1032,
+  "single": "obra-atacadao-totem.jpg"
  }
 }

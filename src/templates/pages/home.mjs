@@ -79,7 +79,7 @@ function supermarketSection() {
 <section class="section section--concrete" aria-labelledby="segmento-titulo">
   <div class="container feature">
     <div class="feature__media slab reveal">
-      ${picture(supermarkets.hero, { alt: 'Obra em supermercado', sizes: '(max-width: 900px) 100vw, 50vw', width: 1000 })}
+      ${picture(supermarkets.hero, { alt: 'Setores de hortifrúti e carnes de um supermercado com os balcões refrigerados em montagem', sizes: '(max-width: 900px) 100vw, 50vw', width: 1000 })}
       <span class="feature__badge">${icon('moon', { size: 18 })} Obra das 22h às 6h</span>
     </div>
     <div class="feature__body">
@@ -103,7 +103,7 @@ function worksSection() {
   <div class="container">
     <div class="split-head">
       ${sectionHead({ eyebrow: 'Obras entregues', title: 'Cada obra começa com uma data de inauguração.', id: 'obras-titulo' })}
-      <p class="split-head__text">Lojas, supermercados, galpões e coberturas entregues no prazo combinado. Clique nas fotos para ampliar.</p>
+      <p class="split-head__text">Supermercados construídos do terreno à inauguração, com estrutura pré-moldada ou metálica. Clique nas fotos para ampliar.</p>
     </div>
     ${gallery(featuredWorks, { cls: 'gallery--mosaic', label: 'Obras em destaque' })}
     <div class="section-actions"><a class="btn btn--dark" href="/obras/">Ver todas as obras ${icon('arrow', { size: 18 })}</a></div>

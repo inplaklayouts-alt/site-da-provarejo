@@ -9,17 +9,19 @@ export function worksPage() {
   const page = {
     path: '/obras/',
     title: 'Obras Entregues: Lojas, Supermercados e Galpões | Provarejo',
-    description: 'Portfólio de obras da Provarejo Engenharia: construção de lojas, reformas com a loja aberta, estrutura metálica e instalações para o varejo.',
+    description: 'Portfólio de obras da Provarejo Engenharia: supermercados construídos do terreno à inauguração, com estrutura pré-moldada ou metálica, fachadas e instalações.',
     breadcrumbs: [{ name: 'Obras', path: '/obras/' }],
     preload: preloadImage('hero-canteiro'),
     pageType: 'CollectionPage',
   };
   const count = (id) => works.filter((w) => w.category === id).length;
+  // Tipos sem nenhuma foto ainda não aparecem no filtro.
+  const usedCategories = categories.filter((c) => count(c.id) > 0);
   const content = `
 ${pageHero({
   eyebrow: 'Portfólio',
   title: 'Obras entregues.',
-  lead: 'Lojas, supermercados, galpões e instalações. Filtre pelo tipo de obra e clique nas fotos para ampliar.',
+  lead: 'Supermercados construídos do terreno à inauguração. Filtre pelo tipo de serviço e clique nas fotos para ampliar.',
   image: 'hero-canteiro',
   crumbs: page.breadcrumbs,
   actions: quoteActions({}),
@@ -28,7 +30,7 @@ ${pageHero({
   <div class="container">
     <div class="filters" data-filters role="toolbar" aria-label="Filtrar obras por tipo">
       <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true">Todas <span>${works.length}</span></button>
-      ${join(categories, (c) => `<button class="filter" type="button" data-filter="${c.id}" aria-pressed="false">${esc(c.label)} <span>${count(c.id)}</span></button>`)}
+      ${join(usedCategories, (c) => `<button class="filter" type="button" data-filter="${c.id}" aria-pressed="false">${esc(c.label)} <span>${count(c.id)}</span></button>`)}
     </div>
     <p class="sr-only" data-filter-status aria-live="polite"></p>
     <div data-filter-grid>${gallery(works.map((w) => w.image), { cls: 'gallery--grid', label: 'Todas as obras' })}</div>
@@ -42,7 +44,7 @@ export function casesIndexPage() {
   const page = {
     path: '/cases/',
     title: 'Cases de Obras com Antes e Depois | Provarejo',
-    description: 'Cases de obras da Provarejo com antes e depois: reforma de supermercado com a loja aberta, galpão em estrutura metálica e retrofit de loja de rua.',
+    description: 'Cases de obras da Provarejo com antes e depois: construção do Supermercado Canossa, estrutura metálica do Supermercado Alvorada e instalações do Mercado Varejão.',
     breadcrumbs: [{ name: 'Cases', path: '/cases/' }],
     preload: preloadImage('hero-canteiro'),
   };
@@ -99,7 +101,7 @@ ${pageHero({
       <div class="facts-card">
         <p class="facts-card__title">${icon('clipboard', { size: 18 })} Ficha da obra</p>
         <dl>
-          <div><dt>Local</dt><dd>${esc(c.location)}</dd></div>
+          ${c.location ? `<div><dt>Local</dt><dd>${esc(c.location)}</dd></div>` : ''}
           ${join(c.facts, ([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`)}
           <div><dt>Serviço</dt><dd><a href="/servicos/${s.slug}/">${esc(s.name)}</a></dd></div>
         </dl>

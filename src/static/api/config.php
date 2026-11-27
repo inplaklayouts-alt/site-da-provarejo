@@ -12,10 +12,10 @@
 
 return [
     // Quem recebe os pedidos (pode ter mais de um endereço).
-    'to' => ['contato@provarejo.com.br'],
+    'to' => ['comercial@provarejo.com.br'],
 
     // Remetente técnico. Precisa ser um e-mail existente do domínio provarejo.com.br.
-    'from_email' => 'contato@provarejo.com.br',
+    'from_email' => 'comercial@provarejo.com.br',
     'from_name' => 'Site Provarejo',
 
     'subject_prefix' => '[Site] ',

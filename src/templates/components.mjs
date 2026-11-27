@@ -91,11 +91,14 @@ export function galleryItem(key, { sizes = '(max-width: 640px) 100vw, (max-width
   if (!w) throw new Error(`Obra não cadastrada para a imagem ${key}`);
   const cat = categoryById[w.category];
   const m = media(key);
+  // Cidade e área só aparecem quando preenchidas em works.mjs.
+  const meta = [w.place, w.area && w.area !== '—' ? w.area : ''].filter(Boolean).map(esc).join(' · ');
+  const caption = [w.type, w.place].filter(Boolean).map(esc).join(' · ');
   return `
 <figure class="gallery-item ${cls} reveal" data-category="${w.category}">
   <button class="gallery-item__btn slab" type="button" data-lightbox-item
     data-full="${esc(srcFor(key, 1600))}" data-width="${m.w}" data-height="${m.h}"
-    data-title="${esc(w.title)}" data-caption="${esc(w.type)} · ${esc(w.place)}" data-alt="${esc(w.alt)}"
+    data-title="${esc(w.title)}" data-caption="${caption}" data-alt="${esc(w.alt)}"
     ${w.caseSlug ? `data-case="/cases/${w.caseSlug}/"` : ''}
     aria-label="Ampliar foto: ${esc(w.title)}, ${esc(w.type)}">
     ${picture(key, { alt: w.alt, sizes, width: 900 })}
@@ -104,7 +107,7 @@ export function galleryItem(key, { sizes = '(max-width: 640px) 100vw, (max-width
   </button>
   ${
     showCaption
-      ? `<figcaption><strong>${esc(w.title)}</strong><span>${esc(w.type)}</span><span class="gallery-item__meta">${icon('pin', { size: 14 })} ${esc(w.place)}${w.area && w.area !== '—' ? ` · ${esc(w.area)}` : ''}</span></figcaption>`
+      ? `<figcaption><strong>${esc(w.title)}</strong><span>${esc(w.type)}</span>${meta ? `<span class="gallery-item__meta">${icon('pin', { size: 14 })} ${meta}</span>` : ''}</figcaption>`
       : ''
   }
 </figure>`;
@@ -169,6 +172,7 @@ export function caseCard(c) {
 // ---------- Números (contador de rolos, como um odômetro) ----------
 
 export function statsRow({ light = true } = {}) {
+  if (!site.stats.length) return '';
   return `
 <dl class="stats${light ? ' stats--light' : ''}">
   ${join(
@@ -408,7 +412,7 @@ ${formTag(id)}
 export function contactAside() {
   return `
 <ul class="contact-list">
-  <li><span class="contact-list__icon">${icon('whatsapp', { size: 20 })}</span><div><strong>WhatsApp</strong><a href="${waLink()}" target="_blank" rel="noopener" data-track="whatsapp_click" data-track-label="lista_contato">${esc(site.phone.display)}</a></div></li>
+  <li><span class="contact-list__icon">${icon('whatsapp', { size: 20 })}</span><div><strong>WhatsApp</strong><a href="${waLink()}" target="_blank" rel="noopener" data-track="whatsapp_click" data-track-label="lista_contato">${esc(site.whatsapp.display)}</a></div></li>
   <li><span class="contact-list__icon">${icon('phone', { size: 20 })}</span><div><strong>Telefone</strong><a href="${telLink}" data-track="phone_click">${esc(site.phone.display)}</a></div></li>
   <li><span class="contact-list__icon">${icon('mail', { size: 20 })}</span><div><strong>E-mail</strong><a href="mailto:${site.email}" data-track="email_click">${esc(site.email)}</a></div></li>
   <li><span class="contact-list__icon">${icon('clock', { size: 20 })}</span><div><strong>Horário</strong><span>${esc(site.hours.display)}</span></div></li>

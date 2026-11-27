@@ -99,7 +99,7 @@ function baseSchema(page) {
 
 function demoBar() {
   if (!site.demo) return '';
-  return `<div class="demo-bar" role="note">${icon('camera', { size: 15 })} Demonstração: fotos provisórias (gatinhos) e textos de exemplo.</div>`;
+  return `<div class="demo-bar" role="note">${icon('camera', { size: 15 })} Demonstração: fotos reais das obras; contatos e alguns textos ainda são de exemplo.</div>`;
 }
 
 function desktopNav(pagePath) {
@@ -225,7 +225,8 @@ ${page.hideCtaBand ? '' : ctaBand(page)}
     <div class="site-footer__col">
       <h2 class="site-footer__title">Contato</h2>
       <ul class="site-footer__contact">
-        <li><a href="${waLink()}" target="_blank" rel="noopener" data-track="whatsapp_click" data-track-label="rodape">${icon('whatsapp', { size: 18 })} ${esc(site.phone.display)}</a></li>
+        <li><a href="${waLink()}" target="_blank" rel="noopener" data-track="whatsapp_click" data-track-label="rodape">${icon('whatsapp', { size: 18 })} ${esc(site.whatsapp.display)}</a></li>
+        <li><a href="${telLink}" data-track="phone_click">${icon('phone', { size: 18 })} ${esc(site.phone.display)}</a></li>
         <li><a href="mailto:${site.email}" data-track="email_click">${icon('mail', { size: 18 })} ${esc(site.email)}</a></li>
         ${hasAddress() ? `<li><span>${icon('pin', { size: 18 })} ${esc(fullAddress())}</span></li>` : ''}
         <li><span>${icon('clock', { size: 18 })} ${esc(site.hours.display)}</span></li>

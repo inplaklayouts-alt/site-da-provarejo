@@ -2,7 +2,7 @@
 
 Site da **Provarejo Engenharia — Soluções para o varejo**, focado em obras: construção de lojas e galpões, reformas com a loja aberta, retrofit, estrutura metálica e instalações. Estático (HTML, CSS e JavaScript puros, sem WordPress e sem dependências), pronto para o **GitHub Pages**.
 
-> **Versão de demonstração.** As fotos são provisórias (gatinhos do [cataas.com](https://cataas.com) com o nome da foto escrito em cima) e os textos de obras, cases e números são exemplos. Enquanto `demo: true` em [`src/content/site.mjs`](src/content/site.mjs), o site mostra uma faixa avisando isso e pede ao Google para **não** indexar as páginas.
+> **Versão oficial.** Fotos das obras reais (Canossa, Alvorada, Varejão, União e Atacadão), WhatsApp (11) 99224-5737, telefone (11) 97522-0112 e e-mail comercial@provarejo.com.br. `demo: false` em [`src/content/site.mjs`](src/content/site.mjs): sem faixa de demonstração e com as páginas liberadas para o Google.
 
 ---
 
@@ -29,13 +29,19 @@ Site da **Provarejo Engenharia — Soluções para o varejo**, focado em obras: 
 
 ## Fotos
 
-Cada lugar de foto tem uma **chave** (ex.: `hero-obra`, `obra-01`, `case-galpao-depois`), listada em [`src/content/photos.mjs`](src/content/photos.mjs) com o texto que aparece no gatinho provisório. Para trocar por uma foto real:
+Cada lugar de foto tem uma **chave** (ex.: `hero-obra`, `obra-canossa-fachada`, `case-alvorada-depois`), listada em [`src/content/photos.mjs`](src/content/photos.mjs). Todas já têm foto real, tirada das pastas das obras (cópias; as pastas originais não foram alteradas). As legendas de cada foto do portfólio ficam em [`src/content/works.mjs`](src/content/works.mjs), e os textos dos cases em [`src/content/cases.mjs`](src/content/cases.mjs).
 
-1. Salve a foto em `_originais/fotos/` com o nome da chave (ex.: `obra-01.jpg`).
-2. Em [`scripts/images.py`](scripts/images.py), acrescente em `PHOTOS` a linha `'obra-01': 'obra-01.jpg',`.
-3. Envie para o GitHub: o GitHub Actions gera as versões AVIF/WebP e o site passa a usar a foto real.
+| Obra | Onde aparece |
+| --- | --- |
+| Supermercado Canossa | Case "da fundação à inauguração" (salão em obra e pronto), 5 fotos no portfólio, fotos de reforma, instalações, supermercados, Sobre e blog |
+| Supermercado Alvorada | Case de estrutura metálica (terreno e loja pronta), 5 fotos no portfólio, foto de estrutura metálica, equipe (Sobre) e blog |
+| Mercado Varejão | Case de instalações (forro e LED), 5 fotos no portfólio, foto de construção e blog |
+| Mercado União | 4 fotos no portfólio e o topo das páginas internas |
+| Atacadão | 3 fotos no portfólio |
 
-Quando todas as fotos forem reais, o site deixa de carregar imagens do cataas.com sozinho.
+Para trocar uma foto: substitua o arquivo em `_originais/fotos/<chave>.jpg` e em `media/fotos/<chave>.jpg` (cópia usada no computador). No GitHub, o GitHub Actions gera as versões AVIF/WebP a partir de `_originais/fotos/`. Para uma chave nova, acrescente também a linha em `PHOTOS`, em [`scripts/images.py`](scripts/images.py).
+
+Duas fotos tinham placa de carro legível; nas cópias do site as placas estão pixeladas.
 
 ## Logo
 
@@ -43,15 +49,14 @@ O logo (`media/marca/logo-provarejo.png`) e o camaleão (`media/marca/camaleao.p
 
 ---
 
-## Pendências antes de publicar
+## Pendências
 
-1. **Dados da empresa** em [`src/content/site.mjs`](src/content/site.mjs): telefone, WhatsApp, e-mail, endereço, razão social, CNPJ e redes sociais (todos marcados com `PREENCHER`).
-2. **Fotos reais** no lugar dos gatinhos (ver acima).
-3. **Textos de exemplo:** obras ([`works.mjs`](src/content/works.mjs)), cases ([`cases.mjs`](src/content/cases.mjs)), números ([`site.mjs`](src/content/site.mjs), `stats`) e a história na página Sobre. Hoje são modelos e não podem ir ao ar como fatos.
-4. **Prazos do FAQ e do planejador:** confira com a engenharia se as faixas de prazo fazem sentido para a empresa.
+1. **Dados da empresa** em [`src/content/site.mjs`](src/content/site.mjs): endereço, razão social, CNPJ e redes sociais (marcados com `PREENCHER`; não aparecem enquanto vazios).
+2. **Números da empresa** (`stats` em `site.mjs`): estão vazios, e a faixa de números fica escondida até receber os números reais.
+3. **Cidade e área de cada obra:** `place` e `area` em [`works.mjs`](src/content/works.mjs) e `location` em [`cases.mjs`](src/content/cases.mjs) (não aparecem enquanto vazios).
+4. **Conferência da engenharia:** legendas e cases foram escritos a partir das fotos; vale confirmar o escopo de cada obra, a história na página Sobre e as faixas de prazo do FAQ e do planejador.
 5. **Política de privacidade:** revisão pelo jurídico ou contador.
-6. **Formulário completo:** ativar o Apps Script ([passo a passo](apps-script/LEIA-ME.md)) ou hospedar com PHP.
-7. **Depois de tudo isso:** mudar `demo: true` para `demo: false` em `site.mjs` (some a faixa de demonstração e o Google passa a indexar o site).
+6. **Formulário completo:** ativar o Apps Script ([passo a passo](apps-script/LEIA-ME.md)) ou hospedar com PHP. Hoje ele monta a mensagem e abre o e-mail ou o WhatsApp do cliente.
 
 ---
 

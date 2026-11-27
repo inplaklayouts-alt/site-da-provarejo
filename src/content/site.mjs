@@ -1,8 +1,8 @@
 // Dados da empresa e configurações gerais do site.
 // Tudo o que aparece em vários lugares (rodapé, schema, contato, política) vem daqui.
 //
-// ATENÇÃO: os campos marcados com "PREENCHER" são provisórios. Troque pelos dados reais
-// antes de publicar (ver "Pendências" no README).
+// Campos marcados com "PREENCHER" ainda estão vazios e não aparecem no site enquanto vazios
+// (ver "Pendências" no README).
 
 const arg = (name) => {
   const hit = process.argv.find((a) => a.startsWith(`--${name}=`));
@@ -30,19 +30,20 @@ export const site = {
   lang: 'pt-BR',
   themeColor: '#1e1f22',
 
-  // Versão de demonstração: mostra uma faixa avisando que fotos e textos são provisórios.
-  // Mude para false quando as fotos reais e os dados da empresa estiverem no lugar.
-  demo: true,
+  // Versão de demonstração: mostra uma faixa avisando que fotos e textos são provisórios
+  // e pede ao Google para não indexar. false = versão oficial.
+  demo: false,
 
   phone: {
-    display: '(11) 90000-0000', // PREENCHER
-    e164: '+5511900000000', // PREENCHER
+    display: '(11) 97522-0112',
+    e164: '+5511975220112',
   },
   whatsapp: {
-    number: '5511900000000', // PREENCHER (só números, com 55 e DDD)
+    number: '5511992245737', // (11) 99224-5737, só números, com 55 e DDD
+    display: '(11) 99224-5737',
     defaultMessage: 'Olá! Vim pelo site da Provarejo e gostaria de falar sobre uma obra.',
   },
-  email: 'contato@provarejo.com.br', // PREENCHER
+  email: 'comercial@provarejo.com.br',
 
   // PREENCHER. Enquanto "street" estiver vazio, o endereço e o mapa não aparecem no site.
   address: {
@@ -65,13 +66,9 @@ export const site = {
   // PREENCHER: { name: 'Instagram', handle: '@...', url: 'https://...', icon: 'instagram' }
   social: [],
 
-  // EXEMPLO: troque pelos números reais (ou apague o item).
-  stats: [
-    { value: 15, prefix: '+', suffix: '', label: 'anos em obras' },
-    { value: 250, prefix: '+', suffix: '', label: 'obras entregues' },
-    { value: 180000, prefix: '+', suffix: ' m²', label: 'construídos e reformados' },
-    { value: 12, prefix: '', suffix: '', label: 'estados atendidos' },
-  ],
+  // Números da empresa (home e Sobre). Vazio = a faixa de números não aparece.
+  // Formato: { value: 250, prefix: '+', suffix: '', label: 'obras entregues' }
+  stats: [],
 
   // Formulário de orçamento.
   //  provider 'apps-script': Google Apps Script (pasta apps-script/). Cole em "endpoint" a URL

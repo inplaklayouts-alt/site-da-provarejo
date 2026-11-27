@@ -1,4 +1,4 @@
-Contact: mailto:contato@provarejo.com.br
+Contact: mailto:comercial@provarejo.com.br
 Expires: 2027-10-13T00:00:00.000Z
 Preferred-Languages: pt, en
 Canonical: https://provarejo.com.br/.well-known/security.txt

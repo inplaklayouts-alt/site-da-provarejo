@@ -1,6 +1,6 @@
 import { site, waLink } from '../../content/site.mjs';
 import { services, supermarkets, serviceBySlug } from '../../content/services.mjs';
-import { works, categories } from '../../content/works.mjs';
+import { works, categories, supermarketWorks } from '../../content/works.mjs';
 import { cases } from '../../content/cases.mjs';
 import { esc, icon, picture, join, preloadImage } from '../lib.mjs';
 import {
@@ -31,7 +31,7 @@ ${pageHero({
 </section>
 <section class="section section--concrete">
   <div class="container feature">
-    <div class="feature__media slab reveal">${picture(supermarkets.hero, { alt: 'Obra em supermercado', sizes: '(max-width: 900px) 100vw, 50vw', width: 1000 })}</div>
+    <div class="feature__media slab reveal">${picture(supermarkets.hero, { alt: 'Setores de hortifrúti e carnes de um supermercado com os balcões refrigerados em montagem', sizes: '(max-width: 900px) 100vw, 50vw', width: 1000 })}</div>
     <div class="feature__body">
       ${sectionHead({ eyebrow: 'Segmento', title: 'Obras para supermercados e atacarejos' })}
       <p>${esc(supermarkets.lead)}</p>
@@ -167,7 +167,7 @@ export function supermarketsPage() {
     preload: preloadImage(sm.hero),
     schema: [faqSchema(sm.faq)],
   };
-  const smWorks = ['obra-01', 'obra-06', 'obra-09'];
+  const smWorks = supermarketWorks;
   const content = `
 ${pageHero({
   eyebrow: 'Supermercados e atacarejos',

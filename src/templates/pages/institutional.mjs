@@ -33,9 +33,8 @@ ${pageHero({
       ${sectionHead({ eyebrow: 'Quem somos', title: 'Da prancheta ao canteiro, a mesma equipe.' })}
       <p>A Provarejo Engenharia nasceu para resolver um problema conhecido de quem tem loja: obras que atrasam, fornecedores que não conversam entre si e reformas que fecham as portas por semanas.</p>
       <p>Nosso jeito de trabalhar é simples. Um engenheiro acompanha a obra do levantamento à entrega, o cronograma fica no contrato e a operação da loja dita a ordem das etapas. Assim a obra se encaixa no varejo, e não o contrário.</p>
-      <p class="muted">Texto de exemplo: conte aqui a história real da empresa, quando começou e quem são os sócios.</p>
     </div>
-    <div class="feature__media slab reveal">${picture('sobre-escritorio', { alt: 'Equipe de engenharia da Provarejo', sizes: '(max-width: 900px) 100vw, 50vw', width: 1000 })}</div>
+    <div class="feature__media slab reveal">${picture('sobre-escritorio', { alt: 'Conferência com trena da armadura de uma sapata antes da concretagem', sizes: '(max-width: 900px) 100vw, 50vw', width: 1000 })}</div>
   </div>
 </section>
 <section class="section section--concrete">

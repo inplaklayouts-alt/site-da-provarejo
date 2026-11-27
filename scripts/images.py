@@ -4,11 +4,11 @@ Pipeline de fotos do site Provarejo.
 Lê as fotos originais de _originais/fotos/, gera versões otimizadas (AVIF + WebP) em
 várias larguras e grava media/manifest.json com as dimensões usadas pelo build.
 
-Enquanto uma foto não estiver aqui, o site mostra uma foto provisória (gatinho) no lugar,
-com o tamanho registrado em src/content/photos.mjs.
+No computador, sem Python, o site usa a própria foto copiada em media/fotos/ (entrada "single" no
+manifest). Este script troca essa entrada pelas versões AVIF/WebP em várias larguras.
 
 Para trocar uma foto provisória por uma real:
-  1. salve o arquivo em _originais/fotos/ (ex.: obra-01.jpg);
+  1. salve o arquivo em _originais/fotos/ (ex.: obra-canossa-fachada.jpg);
   2. registre a chave abaixo, em PHOTOS, com o MESMO nome usado em photos.mjs;
   3. publique (o GitHub Actions roda este script) ou rode:  python -P scripts/images.py
 
@@ -30,6 +30,45 @@ FORCE = '--force' in sys.argv
 # Exemplo:  'hero-obra': 'hero-obra.jpg',
 PHOTOS = {
     'hero-obra': 'hero-obra.webp',
+    'hero-canteiro': 'hero-canteiro.jpg',
+    'servico-construcao': 'servico-construcao.jpg',
+    'servico-reforma': 'servico-reforma.jpg',
+    'servico-estrutura': 'servico-estrutura.jpg',
+    'servico-instalacoes': 'servico-instalacoes.jpg',
+    'segmento-supermercado': 'segmento-supermercado.jpg',
+    'sobre-equipe': 'sobre-equipe.jpg',
+    'sobre-escritorio': 'sobre-escritorio.jpg',
+    'blog-loja-aberta': 'blog-loja-aberta.jpg',
+    'blog-documentacao': 'blog-documentacao.jpg',
+    'blog-estrutura': 'blog-estrutura.jpg',
+    'case-canossa-antes': 'case-canossa-antes.jpg',
+    'case-canossa-depois': 'case-canossa-depois.jpg',
+    'case-varejao-antes': 'case-varejao-antes.jpg',
+    'case-varejao-depois': 'case-varejao-depois.jpg',
+    'case-alvorada-antes': 'case-alvorada-antes.jpg',
+    'case-alvorada-depois': 'case-alvorada-depois.jpg',
+    'obra-canossa-fachada': 'obra-canossa-fachada.jpg',
+    'obra-canossa-adega': 'obra-canossa-adega.jpg',
+    'obra-canossa-estrutura': 'obra-canossa-estrutura.jpg',
+    'obra-canossa-fundacao': 'obra-canossa-fundacao.jpg',
+    'obra-canossa-transformador': 'obra-canossa-transformador.jpg',
+    'obra-varejao-montagem': 'obra-varejao-montagem.jpg',
+    'obra-varejao-laje': 'obra-varejao-laje.jpg',
+    'obra-varejao-salao': 'obra-varejao-salao.jpg',
+    'obra-varejao-eletrocalhas': 'obra-varejao-eletrocalhas.jpg',
+    'obra-varejao-estacionamento': 'obra-varejao-estacionamento.jpg',
+    'obra-uniao-aerea': 'obra-uniao-aerea.jpg',
+    'obra-uniao-guindaste': 'obra-uniao-guindaste.jpg',
+    'obra-uniao-terraplenagem': 'obra-uniao-terraplenagem.jpg',
+    'obra-uniao-estrutura': 'obra-uniao-estrutura.jpg',
+    'obra-alvorada-trelicas': 'obra-alvorada-trelicas.jpg',
+    'obra-alvorada-steeldeck': 'obra-alvorada-steeldeck.jpg',
+    'obra-alvorada-pilares': 'obra-alvorada-pilares.jpg',
+    'obra-alvorada-fundacao': 'obra-alvorada-fundacao.jpg',
+    'obra-alvorada-fachada': 'obra-alvorada-fachada.jpg',
+    'obra-atacadao-aerea': 'obra-atacadao-aerea.jpg',
+    'obra-atacadao-drenagem': 'obra-atacadao-drenagem.jpg',
+    'obra-atacadao-totem': 'obra-atacadao-totem.jpg',
 }
 
 PHOTO_WIDTHS = [480, 800, 1200, 1600]

@@ -136,7 +136,7 @@ function check(name, cond, info = '') {
   check('e-mail normalizado', rows[1][3] === 'maria@example.com');
   check('anexos salvos no Drive', env.state.folders['Provarejo - anexos do site']?.sub[0]?.files.length === 2);
   check('nomes de arquivo higienizados', notif?.attachments.map((a) => a.name).join(',') === 'foto-da-fachada.jpg,planta.pdf', notif?.attachments.map((a) => a.name).join(','));
-  check('e-mail para a Provarejo com resposta ao cliente', notif?.to === 'contato@provarejo.com.br' && notif.replyTo === 'maria@example.com' && notif.attachments.length === 2);
+  check('e-mail para a Provarejo com resposta ao cliente', notif?.to === 'comercial@provarejo.com.br' && notif.replyTo === 'maria@example.com' && notif.attachments.length === 2);
   check('assunto com nome, empresa e serviço', /Orçamento: Maria da Silva \(=SOMA\(A1\)\) — Reforma ou retrofit/.test(notif?.subject || ''), notif?.subject);
   check('HTML do e-mail escapado', !/<script/i.test(notif?.htmlBody || '') && /acentuação/.test(notif?.htmlBody || ''));
   check('confirmação enviada ao cliente', reply?.to === 'maria@example.com' && /Recebemos/.test(reply.subject));

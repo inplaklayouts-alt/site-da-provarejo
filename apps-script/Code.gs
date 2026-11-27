@@ -13,7 +13,7 @@
 
 var CONFIG = {
   // Quem recebe os pedidos. Para mais de um endereço, separe por vírgula.
-  TO: 'contato@provarejo.com.br',
+  TO: 'comercial@provarejo.com.br',
   SENDER_NAME: 'Site Provarejo',
   SUBJECT_PREFIX: '[Site] ',
   AUTOREPLY: true,
